@@ -1,0 +1,92 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 50px;
+        }
+        .container {
+            width: 400px;
+            padding: 20px;
+            border: 1px solid #000;
+            background-color: #fff;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            border-bottom: 1px solid #000;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .form-group label {
+            width: 120px; /* Lebar label yang konsisten */
+            font-weight: bold;
+        }
+        .form-group input[type="text"],
+        .form-group select {
+            flex-grow: 1;
+            padding: 5px;
+            border: 1px solid #000;
+        }
+        .radio-group {
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+        }
+        .radio-group input[type="radio"] {
+            margin-left: 15px;
+            margin-right: 5px;
+        }
+        .radio-line {
+            display: flex;
+            justify-content: flex-start;
+            margin-bottom: 10px;
+        }
+        .radio-line label:first-child {
+            width: 120px;
+            font-weight: bold;
+        }
+        .upload-field {
+            display: flex;
+            align-items: center;
+            flex-grow: 1;
+        }
+        .upload-field input[type="text"] {
+            flex-grow: 1;
+            border: 1px solid #000;
+            margin-right: 5px;
+            padding: 5px;
+        }
+        .upload-field input[type="file"] {
+            display: none;
+        }
+        .upload-field label.browse-button {
+            padding: 5px 10px;
+            border: 1px solid #000;
+            cursor: pointer;
+            background-color: #e0e0e0;
+            white-space: nowrap;
+            box-shadow: 40px gray;
+        }
+        
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .button-container button {
+            padding: 8px 30px;
+            background-color: #e0e0e0;
+            border: 1px solid #000;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .flex-container {
+            display: flex;
+            align-items: center;
+        }

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi Kendaraan</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>
+         
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Registrasi Kendaraan Anda</h2>
+
+        <form action="#" method="post">
+            <div class="radio-line">
+                <label for="status">Status</label>
+                <div class="radio-group">
+                    <input type="radio" id="mahasiswa" name="status" value="mahasiswa" checked>
+                    <label for="mahasiswa">Mahasiswa</label>
+
+                    <input type="radio" id="dosen" name="status" value="dosen">
+                    <label for="dosen">Dosen</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="nim_nidn">NIM/NIDN</label>
+                <input type="text" id="nim_nidn" name="nim_nidn">
+            </div>
+
+            <div class="form-group">
+                <label for="nama_lengkap">Nama Lengkap</label>
+                <input type="text" id="nama_lengkap" name="nama_lengkap">
+            </div>
+
+            <div class="form-group">
+                <label for="prodi">Prodi</label>
+                <select id="prodi" name="prodi">
+                    <option value="">Pilih Prodi</option>
+                    <option value="ti">Teknik Informatika</option>
+                    <option value="si">Sistem Informasi</option>
+                    <option value="ak">Akuntansi</option>
+                </select>
+            </div>
+
+            <div class="radio-line">
+                <label for="jenis_kendaraan">Jenis Kendaraan</label>
+                <div class="radio-group">
+                    <input type="radio" id="motor" name="jenis_kendaraan" value="motor" checked>
+                    <label for="motor">Motor</label>
+
+                    <input type="radio" id="mobil" name="jenis_kendaraan" value="mobil">
+                    <label for="mobil">Mobil</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="nopol">NoPol</label>
+                <input type="text" id="nopol" name="nopol">
+            </div>
+
+            <div class="form-group">
+                <label for="merk">Merk</label>
+                <input type="text" id="merk" name="merk">
+            </div>
+
+            <div class="form-group">
+                <label>Upload STNK</label>
+                <div class="upload-field">
+                    <input type="text" id="stnk_filename" value="" readonly>
+
+                    <input type="file" id="stnk_file" name="stnk_file">
+
+                    <label for="stnk_file" class="browse-button">Browse</label>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button type="submit">Daftar</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        // Script sederhana untuk menampilkan nama file di kotak teks dummy
+        document.getElementById('stnk_file').addEventListener('change', function() {
+            var fileName = this.files.length > 0 ? this.files[0].name : '';
+            document.getElementById('stnk_filename').value = fileName;
+        });
+    </script>
+
+</body>
+</html>
